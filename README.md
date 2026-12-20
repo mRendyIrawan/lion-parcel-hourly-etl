@@ -169,7 +169,11 @@ http://localhost:8080
 The local demonstration login is:
 
 - Username: `admin`
-- Password: `admin`
+- Password: Retrieve the generated password using:
+
+```bash
+docker compose logs airflow-apiserver | grep "Password for user"
+```
 
 The DAG `retail_transactions_hourly` should appear in the Airflow interface.
 
